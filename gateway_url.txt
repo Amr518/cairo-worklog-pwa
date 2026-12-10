@@ -1,1 +1,1 @@
-https://manga-signing-robinson-asks.trycloudflare.com
+https://api.trycloudflare.com
