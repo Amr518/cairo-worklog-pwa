@@ -1,1 +1,1 @@
-https://dialogue-powerpoint-genre-lucas.trycloudflare.com
+https://api.trycloudflare.com
